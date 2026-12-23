@@ -1,16 +1,16 @@
 {
-  "lastCheckedAt": "2026-12-23T17:25:27.963Z",
+  "lastCheckedAt": "2026-12-23T18:32:44.811Z",
   "result": "updated",
   "powerBiRefreshedAt": "2026-12-23T08:20:39.243Z",
   "reportWindow": "2026-11-08 to 2026-12-22",
-  "snapshotGeneratedAt": "2026-12-23T17:25:27.917Z",
+  "snapshotGeneratedAt": "2026-12-23T18:32:44.750Z",
   "reportLink": "https://app.powerbi.com/view?r=eyJrIjoiMDk4MjIwOTgtZDNmMi00NjJiLWJmOTEtMTcwM2YwZTVlOWNjIiwidCI6IjNjZDA3OTg4LTUyNjMtNDA2NC1hZDU1LWU5NTZhYjNkZDExNyIsImMiOjEwfQ%3D%3D",
-  "lastChangeAt": "2026-12-23T17:25:27.917Z",
+  "lastChangeAt": "2026-12-23T18:32:44.750Z",
   "rows": {
     "articleOptions": 29004,
     "categories": 23,
     "outlets": 1107,
     "trendDays": 45
   },
-  "sourceFingerprint": "20aa725ee800fb3cb43ad9ef5c2883cba53b9f7aa1006defe8cd848249ca8a14"
+  "sourceFingerprint": "eee8b4cdc3a6c782ad7a7e76a03775125cb5f40a7cf4fb40eb691ca76949e7d9"
 }
